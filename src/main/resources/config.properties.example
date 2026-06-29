@@ -1,0 +1,4 @@
+sftp.host=YOUR_HOST
+sftp.port=22
+sftp.username=YOUR_USERNAME
+sftp.password=YOUR_PASSWORD
