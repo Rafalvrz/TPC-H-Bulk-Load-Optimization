@@ -1,0 +1,36 @@
+Connect to the SFTP server.
+Implement logging.
+Read .tbl files from the SFTP server.
+Parse each record.
+Build batch inserts.
+Load data into the database.
+
+Config          Load application configuration
+SftpConnection  Manage the SFTP connection
+SftpReader      Read files from the SFTP server
+TblParser       Parse each record
+BatchInserter   Insert records into the database
+
+
+com.tpchbulkloader
+│
+├── Main
+│
+├── config
+│   └── Config
+│
+├── sftp
+│   ├── SftpConnection
+│   └── SftpReader
+│
+├── database
+│   ├── DatabaseConnection
+│   └── BatchInserter
+│
+├── parser
+│   └── TblParser
+│
+├── loader
+│   └── FileLoader
+│
+└── util
